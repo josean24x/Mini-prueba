@@ -1,0 +1,26 @@
+[
+    {
+        "canal": "General",
+        "mensaje": "Este es un nuevo mensaje"
+    },
+    {
+        "canal": "Genral",
+        "mensaje": "Segundo mensaje"
+    },
+    {
+        "canal": "SMS",
+        "mensaje": "Tercer mensaje"
+    },
+    {
+        "canal": "Correo",
+        "mensaje": "otro mensaje mas"
+    },
+    {
+        "canal": "Correo",
+        "mensaje": "asdfasdfasd"
+    },
+    {
+        "canal": "SMS",
+        "mensaje": "Mensaje a pedrito"
+    }
+]
